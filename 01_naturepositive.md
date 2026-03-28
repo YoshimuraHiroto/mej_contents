@@ -1,4 +1,5 @@
 ---
+layout: default
 title: "日本生態学会2025レポート――ネイチャーポジティブ、企業参画、AI"
 series: "生態学と社会をつなぐ現場から"
 post_number: 1
